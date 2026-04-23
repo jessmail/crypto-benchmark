@@ -2,7 +2,7 @@
 """
 Unit tests for the benchmark module.
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 import hashlib

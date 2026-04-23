@@ -9,7 +9,7 @@ Usage:
     python cli.py report
     python cli.py compare ALGO1 ALGO2
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 from __future__ import annotations

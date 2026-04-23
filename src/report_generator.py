@@ -3,7 +3,7 @@
 Report generator -- assembles benchmark results, security analysis,
 embedded analysis, and charts into a comprehensive markdown report.
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 from __future__ import annotations
@@ -117,7 +117,7 @@ def _title_section() -> str:
 **Performance and Security Analysis of SHA-2, SHA-3, and BLAKE2
 for Resource-Constrained Embedded Systems**
 
-Author: Jalal Essmail
+Author: J. Essmail
 Date: {date_str}
 Institution: Provadis Hochschule Frankfurt
 
@@ -402,7 +402,7 @@ def main() -> None:
     """Generate a report from saved benchmark results, or run benchmarks first."""
     print("=" * 60)
     print("  Report Generator")
-    print("  Jalal Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail | Provadis Hochschule Frankfurt")
     print("=" * 60)
     print()
 

@@ -11,7 +11,7 @@ Numbers are based on published reference implementation measurements:
     - AVR-Crypto-Lib on ATmega1284P @ 20 MHz
     - RISC-V BLAKE2 reference (SiFive E31)
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 from __future__ import annotations
@@ -492,7 +492,10 @@ def recommend(
     -------
     Sorted list of dicts with algorithm name, score, and reasoning.
     """
-    from .security_analysis import get_security_profiles
+    try:
+        from .security_analysis import get_security_profiles
+    except ImportError:
+        from security_analysis import get_security_profiles
 
     sec_profiles = {sp.name: sp for sp in get_security_profiles()}
     emb_profiles = profiles or get_embedded_profiles()
@@ -614,7 +617,7 @@ def _print_plain_embedded(profiles: list[EmbeddedProfile]) -> None:
 def main() -> None:
     print("=" * 60)
     print("  Embedded Suitability Analysis - Hash Algorithms")
-    print("  Jalal Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail | Provadis Hochschule Frankfurt")
     print("=" * 60)
 
     profiles = get_embedded_profiles()

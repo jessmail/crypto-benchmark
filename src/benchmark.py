@@ -5,7 +5,7 @@ Core performance benchmark for cryptographic hash algorithms.
 Measures throughput, latency, and memory usage of SHA-2, SHA-3, and BLAKE2
 across multiple data sizes with statistical aggregation.
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 from __future__ import annotations
@@ -374,7 +374,7 @@ def _print_plain_table(results: list[AlgorithmResult]) -> None:
 def main() -> None:
     print("=" * 60)
     print("  Crypto Benchmark - Hash Algorithm Comparison")
-    print("  Jalal Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail | Provadis Hochschule Frankfurt")
     print("=" * 60)
     print()
 

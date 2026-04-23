@@ -6,7 +6,7 @@ Compares HMAC-SHA256, HMAC-SHA3-256, and BLAKE2 keyed hashing performance.
 Relevant for firmware signature verification and message authentication
 in embedded systems.
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 from __future__ import annotations
@@ -263,7 +263,7 @@ def firmware_verification_analysis(results: list[HmacResult]) -> dict:
 def main() -> None:
     print("=" * 60)
     print("  HMAC / Keyed Hashing Benchmark")
-    print("  Jalal Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail | Provadis Hochschule Frankfurt")
     print("=" * 60)
     print()
 

@@ -172,4 +172,4 @@ MIT License -- see [LICENSE](LICENSE).
 
 ## Author
 
-**Jalal Essmail** -- Security Engineering Student, Provadis Hochschule Frankfurt
+**J. Essmail** -- Security Engineering Student, Provadis Hochschule Frankfurt

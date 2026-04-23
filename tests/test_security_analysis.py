@@ -2,7 +2,7 @@
 """
 Unit tests for the security analysis module.
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 import sys

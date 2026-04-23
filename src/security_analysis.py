@@ -14,7 +14,7 @@ References:
     - Bernstein, "Cost analysis of hash collisions", 2009
     - Amy et al., "Estimating the cost of generic quantum pre-image attacks", 2016
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 from __future__ import annotations
@@ -413,7 +413,7 @@ def _print_plain_security(profiles: list[SecurityProfile]) -> None:
 def main() -> None:
     print("=" * 60)
     print("  Security Analysis - Hash Algorithm Comparison")
-    print("  Jalal Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail | Provadis Hochschule Frankfurt")
     print("=" * 60)
     print()
 

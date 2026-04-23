@@ -4,7 +4,7 @@ Visualization module for crypto benchmark results.
 
 Generates matplotlib charts and ASCII tables for terminal output.
 
-Author: Jalal Essmail
+Author: J. Essmail
 """
 
 from __future__ import annotations
