@@ -374,7 +374,7 @@ def _print_plain_table(results: list[AlgorithmResult]) -> None:
 def main() -> None:
     print("=" * 60)
     print("  Crypto Benchmark - Hash Algorithm Comparison")
-    print("  J. Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail")
     print("=" * 60)
     print()
 

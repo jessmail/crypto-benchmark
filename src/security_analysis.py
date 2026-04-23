@@ -413,7 +413,7 @@ def _print_plain_security(profiles: list[SecurityProfile]) -> None:
 def main() -> None:
     print("=" * 60)
     print("  Security Analysis - Hash Algorithm Comparison")
-    print("  J. Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail")
     print("=" * 60)
     print()
 

@@ -263,7 +263,7 @@ def firmware_verification_analysis(results: list[HmacResult]) -> dict:
 def main() -> None:
     print("=" * 60)
     print("  HMAC / Keyed Hashing Benchmark")
-    print("  J. Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail")
     print("=" * 60)
     print()
 

@@ -617,7 +617,7 @@ def _print_plain_embedded(profiles: list[EmbeddedProfile]) -> None:
 def main() -> None:
     print("=" * 60)
     print("  Embedded Suitability Analysis - Hash Algorithms")
-    print("  J. Essmail | Provadis Hochschule Frankfurt")
+    print("  J. Essmail")
     print("=" * 60)
 
     profiles = get_embedded_profiles()
