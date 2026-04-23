@@ -1,4 +1,5 @@
 # Crypto Benchmark - Hash Algorithm Comparison for Embedded Systems
+n![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Python 3.12+](https://img.shields.io/badge/Python-3.12+-blue.svg)
 
 Performance and security analysis of **SHA-2**, **SHA-3**, and **BLAKE2** hash algorithm
 families for resource-constrained embedded environments.
@@ -172,4 +173,4 @@ MIT License -- see [LICENSE](LICENSE).
 
 ## Author
 
-**J. Essmail** -- Security Engineering Student, Provadis Hochschule Frankfurt
+**J. Essmail**
