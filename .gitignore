@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated results
+results/*.png
+results/*.pdf
+results/*.csv
+results/*.json
+results/report.md
+
+# Byte-compiled
+*.pyc
+
+# Distribution
+*.egg
